@@ -1,0 +1,8 @@
+{
+  "id": "ser-2",
+  "name": "EpisodeFlow",
+  "imageUrl": "https://cdn.providerstore.lite/assets/episodeflow.png",
+  "url": "https://providers.example.com/series/episodeflow.json",
+  "userAgent": "ProviderStoreLite/1.0 (Android; TV)",
+  "accentColor": "#AF52DE"
+}

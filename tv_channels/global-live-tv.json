@@ -1,0 +1,8 @@
+{
+  "id": "tv-2",
+  "name": "Global Live TV",
+  "imageUrl": "https://cdn.providerstore.lite/assets/global-livetv.png",
+  "url": "https://providers.example.com/iptv/global-live.m3u8",
+  "userAgent": "Lavf/60.3.100",
+  "accentColor": "#30B0C7"
+}

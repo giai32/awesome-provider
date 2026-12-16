@@ -1,0 +1,8 @@
+{
+  "id": "mus-2",
+  "name": "Concert Live HD",
+  "imageUrl": "https://cdn.providerstore.lite/assets/concert-live.png",
+  "url": "https://providers.example.com/music/concert-live.m3u8",
+  "userAgent": "Lavf/60.3.100",
+  "accentColor": "#FF2D55"
+}

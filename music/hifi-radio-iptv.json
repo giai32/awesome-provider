@@ -1,0 +1,8 @@
+{
+  "id": "mus-1",
+  "name": "HiFi Radio IPTV",
+  "imageUrl": "https://cdn.providerstore.lite/assets/hifi-radio.png",
+  "url": "https://providers.example.com/music/hifi-radio.m3u",
+  "userAgent": "VLC/3.0.20 LibVLC/3.0.20",
+  "accentColor": "#AF52DE"
+}

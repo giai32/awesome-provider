@@ -1,0 +1,8 @@
+{
+  "id": "spt-2",
+  "name": "MatchDay Stream",
+  "imageUrl": "https://cdn.providerstore.lite/assets/matchday-stream.png",
+  "url": "https://providers.example.com/sports/matchday.m3u8",
+  "userAgent": "ExoPlayerLib/2.19.1",
+  "accentColor": "#00C7BE"
+}

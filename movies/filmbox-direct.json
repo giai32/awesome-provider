@@ -1,0 +1,8 @@
+{
+  "id": "mov-3",
+  "name": "FilmBox Direct",
+  "imageUrl": "https://cdn.providerstore.lite/assets/filmbox-direct.png",
+  "url": "https://providers.example.com/movies/filmbox-direct.json",
+  "userAgent": "ExoPlayerLib/2.19.1 (Linux; Android 14)",
+  "accentColor": "#5856D6"
+}

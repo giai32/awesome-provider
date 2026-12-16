@@ -1,0 +1,8 @@
+{
+  "id": "mov-4",
+  "name": "PrimeReel Lite",
+  "imageUrl": "https://cdn.providerstore.lite/assets/primereel-lite.png",
+  "url": "https://providers.example.com/movies/primereel-lite.json",
+  "userAgent": "Dalvik/2.1.0 (Linux; U; Android 14)",
+  "accentColor": "#007AFF"
+}

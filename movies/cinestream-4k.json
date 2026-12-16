@@ -1,0 +1,8 @@
+{
+  "id": "mov-1",
+  "name": "CineStream 4K",
+  "imageUrl": "https://cdn.providerstore.lite/assets/cinestream-4k.png",
+  "url": "https://providers.example.com/movies/cinestream-4k.json",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+  "accentColor": "#FF3B30"
+}

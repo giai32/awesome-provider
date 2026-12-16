@@ -1,0 +1,8 @@
+{
+  "id": "adt-1",
+  "name": "Adult Channels",
+  "imageUrl": "https://cdn.providerstore.lite/assets/adult-channels.png",
+  "url": "https://providers.example.com/adult/channels.json",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+  "accentColor": "#FF3B30"
+}

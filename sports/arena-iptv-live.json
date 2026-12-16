@@ -1,0 +1,8 @@
+{
+  "id": "spt-1",
+  "name": "Arena IPTV Live",
+  "imageUrl": "https://cdn.providerstore.lite/assets/arena-iptv.png",
+  "url": "https://providers.example.com/sports/arena-live.m3u8",
+  "userAgent": "VLC/3.0.20 LibVLC/3.0.20",
+  "accentColor": "#34C759"
+}

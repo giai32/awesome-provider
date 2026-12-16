@@ -1,0 +1,8 @@
+{
+  "id": "tv-1",
+  "name": "IPTV Channels",
+  "imageUrl": "https://cdn.providerstore.lite/assets/iptv-channels.png",
+  "url": "https://iptv-org.github.io/iptv/index.m3u",
+  "userAgent": "VLC/3.0.20 LibVLC/3.0.20",
+  "accentColor": "#007AFF"
+}

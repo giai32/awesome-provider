@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "movies",
+      "name": "Movies",
+      "symbol": "MOVIES",
+      "accentColor": "#FF3B30",
+      "path": "movies",
+      "providers": [
+        "cinestream-4k.json",
+        "hdhub-vault.json",
+        "filmbox-direct.json",
+        "primereel-lite.json"
+      ]
+    },
+    {
+      "id": "tv_channels",
+      "name": "TV Channels",
+      "symbol": "TV_CHANNELS",
+      "accentColor": "#007AFF",
+      "path": "tv_channels",
+      "providers": [
+        "iptv-channels.json",
+        "global-live-tv.json",
+        "freeview-streams.json"
+      ]
+    },
+    {
+      "id": "series",
+      "name": "Series",
+      "symbol": "SERIES",
+      "accentColor": "#5856D6",
+      "path": "series",
+      "providers": [
+        "bingebox-hub.json",
+        "episodeflow.json"
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "symbol": "SPORTS",
+      "accentColor": "#34C759",
+      "path": "sports",
+      "providers": [
+        "arena-iptv-live.json",
+        "matchday-stream.json"
+      ]
+    },
+    {
+      "id": "anime",
+      "name": "Anime",
+      "symbol": "ANIME",
+      "accentColor": "#FF2D55",
+      "path": "anime",
+      "providers": [
+        "kitsune-sub-dub.json",
+        "sakura-stream.json"
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "symbol": "MUSIC",
+      "accentColor": "#AF52DE",
+      "path": "music",
+      "providers": [
+        "hifi-radio-iptv.json",
+        "concert-live-hd.json"
+      ]
+    },
+    {
+      "id": "news",
+      "name": "News",
+      "symbol": "NEWS",
+      "accentColor": "#30B0C7",
+      "path": "news",
+      "providers": [
+        "world-news-24-7.json"
+      ]
+    },
+    {
+      "id": "kids",
+      "name": "Kids",
+      "symbol": "KIDS",
+      "accentColor": "#FF9500",
+      "path": "kids",
+      "providers": [
+        "toonclub-safe.json"
+      ]
+    },
+    {
+      "id": "docs",
+      "name": "Docs",
+      "symbol": "DOCUMENTARY",
+      "accentColor": "#00C7BE",
+      "path": "docs",
+      "providers": [
+        "earth-and-science.json"
+      ]
+    },
+    {
+      "id": "adult",
+      "name": "Adult",
+      "symbol": "ADULT",
+      "accentColor": "#FF3B30",
+      "path": "adult",
+      "providers": [
+        "adult-channels.json"
+      ]
+    }
+  ]
+}

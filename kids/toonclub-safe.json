@@ -1,0 +1,8 @@
+{
+  "id": "kid-1",
+  "name": "ToonClub Safe",
+  "imageUrl": "https://cdn.providerstore.lite/assets/toonclub.png",
+  "url": "https://providers.example.com/kids/toonclub.m3u8",
+  "userAgent": "ExoPlayerLib/2.19.1",
+  "accentColor": "#FF9500"
+}

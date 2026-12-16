@@ -1,0 +1,8 @@
+{
+  "id": "ani-2",
+  "name": "Sakura Stream",
+  "imageUrl": "https://cdn.providerstore.lite/assets/sakura-stream.png",
+  "url": "https://providers.example.com/anime/sakura.json",
+  "userAgent": "ProviderStoreLite/1.0",
+  "accentColor": "#AF52DE"
+}

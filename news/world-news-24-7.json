@@ -1,0 +1,8 @@
+{
+  "id": "nws-1",
+  "name": "World News 24/7",
+  "imageUrl": "https://cdn.providerstore.lite/assets/world-news.png",
+  "url": "https://providers.example.com/news/world-247.m3u8",
+  "userAgent": "VLC/3.0.20 LibVLC/3.0.20",
+  "accentColor": "#30B0C7"
+}

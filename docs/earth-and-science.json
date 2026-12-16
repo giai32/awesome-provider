@@ -1,0 +1,8 @@
+{
+  "id": "doc-1",
+  "name": "Earth & Science",
+  "imageUrl": "https://cdn.providerstore.lite/assets/earth-science.png",
+  "url": "https://providers.example.com/docs/earth-science.json",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+  "accentColor": "#00C7BE"
+}

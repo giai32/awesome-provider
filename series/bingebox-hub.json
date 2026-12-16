@@ -1,0 +1,8 @@
+{
+  "id": "ser-1",
+  "name": "BingeBox Hub",
+  "imageUrl": "https://cdn.providerstore.lite/assets/bingebox-hub.png",
+  "url": "https://providers.example.com/series/bingebox.json",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15",
+  "accentColor": "#5856D6"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "mov-2",
+  "name": "HDHub Vault",
+  "imageUrl": "https://cdn.providerstore.lite/assets/hdhub-vault.png",
+  "url": "https://providers.example.com/movies/hdhub-vault.json",
+  "userAgent": "ProviderStoreLite/1.0 (Android; Mobile)",
+  "accentColor": "#FF9500"
+}
